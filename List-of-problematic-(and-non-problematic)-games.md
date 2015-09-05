@@ -1,0 +1,31 @@
+## Games personally known to be problematic
+### Lets svdt start up to emergency mode, but not main UI
+* Animal Crossing: New Leaf.
+
+### Won't let svdt start at all
+* Kirby: Triple Deluxe. svdt startup consistently hangs on a white lower screen during the bootloader stage.
+
+## Games tested by others with problems
+* FIFA 13.
+* Super Smash Bros. for 3DS.
+
+## Other notes
+* Any problems that affect save_manager will affect svdt to some extent. They use the same ninjhax2 backend.
+* Anti-anti savegame restore measures are not implemented in svdt, and likely won't ever be, since every game has slight variations on the exact mechanism.
+* It is possible that for some games (released after 2015/06?), svdt (i.e. the ninjhax2 backend) does not access decrypted save data.
+
+## On the plus side ... games personally tested to work
+... by which I mean that svdt can access the games. *No guarantee of being able to restore save games in a usable way.*
+### exploited (*hax) games
+* Cubic Ninja
+* Ocarina of Time 3D
+* Ironfall: Invasion
+
+### unexploited games
+* Pilotwings Resort
+* Yo-Kai Watch
+* Gyakuten Saiban [Ace Attorney] 123
+* Professor Layton and the Miracle Mask
+* Professor Layton and the Azran Legacy
+* Luigi's Mansion: Dark Moon
+* Pokémon X
