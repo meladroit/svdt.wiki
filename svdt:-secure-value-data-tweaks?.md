@@ -1,6 +1,6 @@
 That's a terrible backronym. But that aside, even if we can't fetch the title ID, there are a few ways to go about this.
 * Require user to throw a secure value descriptor on the SD root. (So svdt can still get away with dumping sd:/svdt_inject wholesale, but could read from, say, sd:/svdt_sv_data for offsets and filenames.) This is prone to user error, and is best avoided.
-* For emergency injects, first execute an emergency dump as well, and then later if user can be prompted to select the correct target title, we can use associated offsets to rewrite files with proper save values. However, for games like ACNL and SSB, we get no such prompt
+* For emergency injects, first execute an emergency dump as well, and then later if user can be prompted to select the correct target title, we can use associated offsets to rewrite files with proper save values. However, for games like ACNL and SSB, the user gets no such prompt because gfxInitDefault (apparently) fails miserably.
 * Use hackish disambiguation. This is actually possible, to a great extent. The below list should incorporate all games for which secure value data offsets are known:
  * ACNL is likely the only game with a file named garden.dat.
  * The Pokémon games both have a single file named main, but the secure value offsets are different. Luckily, the file sizes seem to be also different (ORAS offset is 0x75e00, but XY files aren't even big enough for that offset.)
