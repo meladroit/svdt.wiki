@@ -1,0 +1,9 @@
+That's a terrible backronym. But that aside, even if we can't fetch the title ID, there are a few ways to go about this.
+* Require user to throw a secure value descriptor on the SD root. (So svdt can still get away with dumping sd:/svdt_inject wholesale, but could read from, say, sd:/svdt_sv_data for offsets and filenames.) This is prone to user error, and is best avoided.
+* For emergency injects, first execute an emergency dump as well, and then later if user can be prompted to select the correct target title, we can use associated offsets to rewrite files with proper save values. However, for games like ACNL and SSB, we get no such prompt
+* Use hackish disambiguation. This is actually possible, to a great extent. The below list should incorporate all games for which secure value data offsets are known:
+ * ACNL is likely the only game with a file named garden.dat.
+ * The Pokémon games both have a single file named main, but the secure value offsets are different. Luckily, the file sizes seem to be also different (ORAS offset is 0x75e00, but XY files aren't even big enough for that offset.)
+ * Pokémon Rumble World is the only game (we hope) with ***149 save files***, specifically under /00slot00/. Thankfully only one of them matters for anti-savegame restore, it seems.
+ * SSB has account_data.bin and system_data.bin. It's possible this is far from the only game with those two particular files, but 
+ * Pokémon Shuffle is almost certainly not the only game with a file named savedata.bin, but it does play nicely with svdt. Therefore, for now we can just disable secure value data tweaks for this game at startup, and enable them when the user selects this title.
