@@ -8,6 +8,7 @@
 ## Games tested by others with problems
 * FIFA 13.
 * Super Smash Bros. for 3DS.
+* RE Mercenaries.
 
 ## Other notes
 * Any problems that affect save_manager will affect svdt to some extent. They use the same ninjhax2 backend.
