@@ -23,7 +23,7 @@ So, quick summary (with thanks to <a href="https://gbatemp.net/threads/antisaveg
 
 The secure value is always 8 bytes. For Pokémon Rumble World, we have <a href="https://gbatemp.net/threads/pokemon-rumble-world-diamonds-p-tool.386526/">more nonsense</a> to tread through:
 
-* Save data is compressed with usual zlib compression, but has a 0x30-long header stuck in front. 0x28 is an isCompressed bit.
+* Save data is compressed with usual zlib compression, but has a 0x30-long header stuck in front. 0x28 is an isCompressed bit. Importantly, the compression level is 9, not the default 6.
 * Once save data is recompressed, most of the header data doesn't need to be updated, but the CRC32 checksum of uncompressed data does need to be updated, at 0x8 of compressed data.
 
 However, since we have lovely 3DS portlibs, we can just use zlib built for 3DS!
