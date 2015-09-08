@@ -16,6 +16,7 @@ These games are a whole other problem, it seems. Possibly a problem in the ninjh
 * Mario and Luigi: Dream Team. Same issue as Kirby 3DX.
 * Virtue's Last Reward. Ditto.
 * Pokémon Mystery Dungeon: Gates to Infinity. Ditto.
+
 ### Unspecified
 * RE Mercenaries.
 
