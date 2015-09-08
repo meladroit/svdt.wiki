@@ -1,14 +1,17 @@
 ## Games personally known to be problematic
 ### Lets svdt start up to emergency mode, but not main UI
+These games seem to glitch svdt out while it tries to gfxInitDefault().
 * Animal Crossing: New Leaf.
 
 ### Won't let svdt start at all
+These games are a whole other problem, it seems. Possibly a problem in the ninjhax2 backend.
 * Kirby: Triple Deluxe. svdt startup consistently hangs on a white lower screen during the bootloader stage.
 
 ## Games tested by others with problems
 ### Lets svdt start up to emergency mode, but not main UI
 * Super Smash Bros. for 3DS.
 * FIFA 13.
+
 ### Won't let svdt start at all
 * Mario and Luigi: Dream Team. Same issue as Kirby 3DX.
 * Virtue's Last Reward. Ditto.
