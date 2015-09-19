@@ -36,6 +36,9 @@ These games are a whole other problem, it seems. Possibly a problem in the ninjh
 * Professor Layton and the Miracle Mask
 * Professor Layton and the Azran Legacy
 * Luigi's Mansion: Dark Moon
+* Paper Mario Sticker Star
+* New Super Mario Bros. 2
 * Pokémon X
+* Pokémon Alpha Sapphire
 * Pokémon Shuffle
 * Pokémon Rumble World
