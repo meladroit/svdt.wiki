@@ -4,15 +4,15 @@ Games in bold are personally tested.
 ### Lets svdt start up to emergency mode, but not main UI
 These games seem to glitch svdt out while it tries to gfxInitDefault().
 * **Animal Crossing: New Leaf.**
-* Super Smash Bros. for 3DS.
 * FIFA 13.
+* Super Smash Bros. for 3DS.
 
 ### Won't let svdt start at all
 These games are a whole other problem, it seems. Possibly a problem in the ninjhax2 backend.
 * **Kirby: Triple Deluxe.** svdt startup consistently hangs on a white lower screen during the bootloader stage.
 * Mario and Luigi: Dream Team. Same issue as Kirby 3DX.
-* Virtue's Last Reward. Ditto.
 * Pokémon Mystery Dungeon: Gates to Infinity. Ditto.
+* Virtue's Last Reward. Ditto.
 
 ### Unspecified problems
 * RE Mercenaries.
@@ -26,19 +26,20 @@ These games are a whole other problem, it seems. Possibly a problem in the ninjh
 ... by which I mean that svdt can access the games. *No guarantee of being able to restore save games in a usable way.*
 ### exploited (*hax) games
 * Cubic Ninja
-* Ocarina of Time 3D
 * Ironfall: Invasion
+* Ocarina of Time 3D
 
 ### unexploited games
-* Pilotwings Resort
-* Yo-Kai Watch
 * Gyakuten Saiban [Ace Attorney] 123
-* Professor Layton and the Miracle Mask
-* Professor Layton and the Azran Legacy
 * Luigi's Mansion: Dark Moon
-* Paper Mario Sticker Star
+* Mario Kart 7
 * New Super Mario Bros. 2
+* Paper Mario Sticker Star
+* Pilotwings Resort
 * Pokémon X
 * Pokémon Alpha Sapphire
 * Pokémon Shuffle
 * Pokémon Rumble World
+* Professor Layton and the Miracle Mask
+* Professor Layton and the Azran Legacy
+* Yo-Kai Watch
